@@ -19,9 +19,6 @@ parameters:
         - php
         - phpt
 
-    excludePaths:
-        - tests/temp/*
-
     exceptions:
         uncheckedExceptionClasses:
             - Throwable
